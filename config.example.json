@@ -1,0 +1,28 @@
+{
+    "mqtt": {
+        "client_id": "some.client.id",
+        "scheme": "tcp",
+        "host": "some.broker.host.ip",
+        "port": 1883,
+        "username": "some.broker.username",
+        "password": "some.broker.password"
+    },
+    "persistence": {
+        "host": "some.db.host.ip",
+        "port": 5432,
+        "username": "some.db.username",
+        "password": "some.db.password",
+        "dbname": "some.db.name"
+    },
+    "rules": [
+        {
+            "action": "accept",
+            "domain": ["sensor"],
+            "state_class": ["measurement"],
+            "device_class": ["temperature", "humidity"]
+        },
+        {
+            "action": "reject"
+        }
+    ]
+}
